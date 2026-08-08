@@ -13,6 +13,11 @@ Scalable, containerized workflow orchestration for high-performance computing (H
 
 </div>
 
+
+> [!NOTE]
+> **Product Demonstration**: This repository serves as an architectural overview, feature documentation, and visual demonstration of the platform. Source code and underlying pipelines are maintained in private repositories for proprietary and client confidentiality purposes. Live interactive showcases are available at the [Portfolio Website](https://yulianuzhnenko.github.io/portfolio/).
+
+
 ---
 
 ## 🧬 Overview
